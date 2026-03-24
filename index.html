@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Cloud Runner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.23.4/full/pyodide.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Python <span class="neon">Executor</span></h1>
+            <p>Drag & Drop .py files or type code below</p>
+        </header>
+
+        <div id="drop-zone" class="drop-area">
+            <textarea id="code-editor" placeholder="Write your Python code here..."></textarea>
+        </div>
+
+        <div class="controls">
+            <button onclick="runPython()" id="run-btn">Run Code</button>
+            <div id="status">Status: <span id="engine-status">Loading Engine...</span></div>
+        </div>
+
+        <div class="output-container">
+            <h3>Terminal Output:</h3>
+            <pre id="output"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
